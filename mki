@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+<meta charset="UTF-8">
+<title>MKI – متجر العطور</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<style>
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #f5f6f8;
+  color: #2B2E34;
+}
+
+header {
+  background: #0B1C2D;
+  padding: 20px;
+  color: white;
+  text-align: center;
+}
+
+header h1 {
+  margin: 0;
+  font-size: 40px;
+  letter-spacing: 4px;
+}
+
+header p {
+  margin-top: 5px;
+  font-size: 14px;
+  color: #cfd8e3;
+}
+
+.hero {
+  padding: 40px 20px;
+  text-align: center;
+}
+
+.hero h2 {
+  color: #0B1C2D;
+}
+
+.products {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 20px;
+  padding: 20px;
+}
+
+.product {
+  background: white;
+  border-radius: 8px;
+  padding: 20px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.08);
+}
+
+.product h3 {
+  margin-top: 0;
+  color: #1F4FD8;
+}
+
+.price {
+  font-weight: bold;
+  margin: 10px 0;
+}
+
+button {
+  background: #1F4FD8;
+  border: none;
+  color: white;
+  padding: 10px;
+  width: 100%;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #163bb0;
+}
+
+.about, .contact {
+  padding: 30px 20px;
+  background: white;
+  margin: 20px;
+  border-radius: 8px;
+}
+
+footer {
+  background: #2B2E34;
+  color: white;
+  text-align: center;
+  padding: 15px;
+  font-size: 14px;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <h1>MKI</h1>
+  <p>ريحتك كتعبّر عليك</p>
+</header>
+
+<section class="hero">
+  <h2>مرحبا بك فـ MKI</h2>
+  <p>براند ديال العطور بلمسة عصرية وجودة عالية</p>
+</section>
+
+<section class="products">
+  <div class="product">
+    <h3>MKI Noir</h3>
+    <p>عطر قوي وغامض، مثالي للّيل والمناسبات.</p>
+    <div class="price">199 درهم</div>
+    <button>شري دابا</button>
+  </div>
+
+  <div class="product">
+    <h3>MKI Oud Royal</h3>
+    <p>ريحة العود الفاخرة بثبات قوي.</p>
+    <div class="price">249 درهم</div>
+    <button>شري دابا</button>
+  </div>
+
+  <div class="product">
+    <h3>MKI Fresh Wave</h3>
+    <p>عطر منعش وخفيف للنهار.</p>
+    <div class="price">179 درهم</div>
+    <button>شري دابا</button>
+  </div>
+
+  <div class="product">
+    <h3>MKI Amber Touch</h3>
+    <p>مزيج دافئ وأنيق كيدوم.</p>
+    <div class="price">219 درهم</div>
+    <button>شري دابا</button>
+  </div>
+
+  <div class="product">
+    <h3>MKI Velvet Rose</h3>
+    <p>ريحة ورد ناعمة وفاخرة.</p>
+    <div class="price">189 درهم</div>
+    <button>شري دابا</button>
+  </div>
+</section>
+
+<section class="about">
+  <h2>حول MKI</h2>
+  <p>
+    MKI هو براند ديال العطور كيجمع بين البساطة والجودة،  
+    هدفنا نقدمو روائح مميزة بثمن مناسب وبهوية واضحة.
+  </p>
+</section>
+
+<section class="contact">
+  <h2>تواصل معنا</h2>
+  <p>📧 contact@mki.ma</p>
+  <p>📱 Instagram: @mki.parfum</p>
+</section>
+
+<footer>
+  © 2026 MKI – جميع الحقوق محفوظة
+</footer>
+
+</body>
+</html>
